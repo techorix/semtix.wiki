@@ -1,3 +1,3 @@
 Welcome to the semtix wiki!
 
-Here would be a good place to host photos to see and explain how the application works.
+This Wiki is not used as of yet. You may look at the 'Semtix Features.odt' file to get a better impression on what the software is and how it works.
